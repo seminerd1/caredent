@@ -1,0 +1,6 @@
+{
+  "name": "CareDent Specialty Dental Clinic",
+  "description": "Premium dental specialty clinic website in Addis Ababa, Ethiopia with Amharic and English language support, dental services, doctor profiles, online appointment booking, and contact details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
