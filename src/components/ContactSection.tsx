@@ -153,8 +153,8 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                   </div>
                   <div>
                     <h4 className="font-semibold text-white">Phone Number & Inquiries</h4>
-                    <a href="tel:0910585806" className="text-stone-300 hover:text-teal-400 transition-colors text-xs sm:text-sm mt-0.5 font-mono block">
-                      {t.contact.phoneVal}
+                    <a href="tel:+251910585806" className="text-stone-300 hover:text-teal-400 transition-colors text-xs sm:text-sm mt-0.5 font-mono block">
+                      +251 910 585 806
                     </a>
                   </div>
                 </div>
@@ -290,7 +290,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                         required
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
-                        placeholder="091 058 5806"
+                        placeholder="+251 910 585 806"
                         className="w-full px-4 py-3 rounded-xl bg-stone-800/90 border border-stone-700/90 text-white text-sm focus:outline-none focus:border-teal-400 transition-colors font-mono"
                       />
                     </div>

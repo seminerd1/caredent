@@ -120,7 +120,7 @@ export const Footer: React.FC<FooterProps> = ({ onSelectPage }) => {
                 <a 
                   href="#contact" 
                   onClick={() => { if (onSelectPage) onSelectPage('home', '#contact'); }} 
-                  className="hover:text-teal-400 transition-colors"
+                  className="hover:text-teal-400 transition-colors font-semibold hover:underline"
                 >
                   {t.nav.contact}
                 </a>
@@ -161,7 +161,7 @@ export const Footer: React.FC<FooterProps> = ({ onSelectPage }) => {
               </p>
               <p className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-teal-400 shrink-0" />
-                <a href="tel:0910585806" className="hover:underline font-mono">091 058 5806</a>
+                <a href="tel:+251910585806" className="hover:underline font-mono">+251 910 585 806</a>
               </p>
               <p className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-teal-400 shrink-0" />
