@@ -46,7 +46,7 @@ export const ParallaxBanner: React.FC<ParallaxBannerProps> = ({
               <h2 className="text-3xl sm:text-5xl lg:text-6xl font-normal tracking-tight text-white leading-tight">
                 {lang === 'am' ? (
                   <>
-                    በ3D ስካነር እና በሌዘር የተደገፈ <br className="hidden sm:inline" />
+                     በሌዘር የተደገፈ <br className="hidden sm:inline" />
                     <span className="text-teal-400 font-semibold">ያለ ህመም የሚሰጥ</span> የጥርስ ሕክምና
                   </>
                 ) : (
@@ -78,7 +78,7 @@ export const ParallaxBanner: React.FC<ParallaxBannerProps> = ({
                 <div className="p-4 rounded-2xl bg-stone-950/60 border border-stone-800/80 h-full">
                   <div className="flex items-center gap-2 text-teal-400 font-semibold text-sm mb-1">
                     <CheckCircle2 className="w-4 h-4" />
-                    <span>{lang === 'am' ? 'ጀርመን ስታንዳርድ ማፅጃ' : 'Class-B Sterilization'}</span>
+                    <span>{lang === 'am' ? 'ክላስ ቢ እስቴሪያላይዜሽን' : 'Class-B Sterilization'}</span>
                   </div>
                   <p className="text-xs text-stone-300">
                     {lang === 'am'
@@ -92,7 +92,7 @@ export const ParallaxBanner: React.FC<ParallaxBannerProps> = ({
                 <div className="p-4 rounded-2xl bg-stone-950/60 border border-stone-800/80 h-full">
                   <div className="flex items-center gap-2 text-teal-400 font-semibold text-sm mb-1">
                     <CheckCircle2 className="w-4 h-4" />
-                    <span>{lang === 'am' ? 'ያለ ህመም ማደነዝ' : 'Gentle Anesthesia'}</span>
+                    <span>{lang === 'am' ? 'ህመም ቀናሽ ማደንዘዣ' : 'Gentle Anesthesia'}</span>
                   </div>
                   <p className="text-xs text-stone-300">
                     {lang === 'am'
