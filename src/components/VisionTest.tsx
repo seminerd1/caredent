@@ -215,7 +215,7 @@ export const VisionTest: React.FC<VisionTestProps> = ({ onOpenAppointment }) => 
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 my-6">
                   {[
-                    { label: lang === 'am' ? 'ጥርስ ማብራት (Teeth Whitening)' : 'Whiter Teeth (Teeth Whitening)', val: 'whitening' },
+                    { label: lang === 'am' ? 'ጥርስ ማንጣት (Teeth Whitening)' : 'Whiter Teeth (Teeth Whitening)', val: 'whitening' },
                     { label: lang === 'am' ? 'ጥርስ ማስተካከያ (Braces / Aligners)' : 'Straighter Teeth (Braces / Aligners)', val: 'braces' },
                     { label: lang === 'am' ? 'የወለቀ ጥርስ መተካት (Dental Implants)' : 'Replace Missing Teeth (Implants)', val: 'implants' },
                     { label: lang === 'am' ? 'የጥርስ ማፅዳትና መደበኛ ምርመራ' : 'Routine Cleaning & Checkup', val: 'cleaning' },
