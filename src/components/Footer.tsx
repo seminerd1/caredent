@@ -1,28 +1,24 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
-import { Phone, MapPin, Globe, ArrowUp, Facebook, Instagram, Mail } from 'lucide-react';
+import { Phone, MapPin, Globe, Facebook, Instagram, Mail } from 'lucide-react';
 import logoImg from '../assets/images/caredent_logo_1786479971708.jpg';
 
 interface FooterProps {
   onSelectPage?: (page: 'home' | 'faq', anchor?: string) => void;
 }
 
-export const Footer: React.FC<FooterProps> = ({ onSelectPage }) => {
+export const Footer: React.FC<FooterProps> = () => {
   const { lang, toggleLang, t } = useLanguage();
-
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
 
   return (
     <footer className="bg-stone-950 text-stone-400 border-t border-stone-800 text-xs sm:text-sm pt-16 pb-12 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         
         {/* Top Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
           
           {/* Brand & Mission */}
-          <div className="lg:col-span-4 space-y-4">
+          <div className="space-y-4">
             <a href="#" className="flex items-center gap-3 group">
               <img
                 src={logoImg}
@@ -38,7 +34,7 @@ export const Footer: React.FC<FooterProps> = ({ onSelectPage }) => {
               </div>
             </a>
 
-            <p className="text-stone-300 text-xs sm:text-sm leading-relaxed">
+            <p className="text-stone-300 text-xs sm:text-sm leading-relaxed max-w-xl">
               {t.footer.aboutText}
             </p>
 
@@ -76,85 +72,10 @@ export const Footer: React.FC<FooterProps> = ({ onSelectPage }) => {
             </div>
           </div>
 
-          {/* Quick Links */}
-          <div className="lg:col-span-2 space-y-3">
-            <h4 className="text-sm font-bold text-white uppercase tracking-wider">{t.footer.quickLinks}</h4>
-            <ul className="space-y-2 text-stone-300">
-              <li>
-                <a 
-                  href="#" 
-                  onClick={(e) => { e.preventDefault(); if (onSelectPage) onSelectPage('home', '#'); window.scrollTo({ top: 0, behavior: 'smooth' }); }} 
-                  className="hover:text-teal-400 transition-colors"
-                >
-                  {t.nav.home}
-                </a>
-              </li>
-              <li>
-                <a 
-                  href="#about" 
-                  onClick={() => { if (onSelectPage) onSelectPage('home', '#about'); }} 
-                  className="hover:text-teal-400 transition-colors"
-                >
-                  {t.nav.about}
-                </a>
-              </li>
-              <li>
-                <a 
-                  href="#services" 
-                  onClick={() => { if (onSelectPage) onSelectPage('home', '#services'); }} 
-                  className="hover:text-teal-400 transition-colors"
-                >
-                  {t.nav.services}
-                </a>
-              </li>
-              <li>
-                <a 
-                  href="#doctors" 
-                  onClick={() => { if (onSelectPage) onSelectPage('home', '#doctors'); }} 
-                  className="hover:text-teal-400 transition-colors"
-                >
-                  {t.nav.doctors}
-                </a>
-              </li>
-              <li>
-                <a 
-                  href="#contact" 
-                  onClick={() => { if (onSelectPage) onSelectPage('home', '#contact'); }} 
-                  className="hover:text-teal-400 transition-colors font-semibold hover:underline"
-                >
-                  {t.nav.contact}
-                </a>
-              </li>
-              <li>
-                <a 
-                  href="#faq" 
-                  onClick={(e) => { e.preventDefault(); if (onSelectPage) onSelectPage('faq'); window.scrollTo({ top: 0, behavior: 'smooth' }); }} 
-                  className="hover:text-teal-400 transition-colors font-semibold text-teal-400"
-                >
-                  {lang === 'am' ? 'ተደጋጋሚ ጥያቄዎች (FAQ)' : 'FAQs'}
-                </a>
-              </li>
-            </ul>
-          </div>
-
-          {/* Services */}
-          <div className="lg:col-span-3 space-y-3">
-            <h4 className="text-sm font-bold text-white uppercase tracking-wider">{t.footer.servicesTitle}</h4>
-            <ul className="space-y-2 text-stone-300">
-              {t.services.items.map((s) => (
-                <li key={s.id}>
-                  <a href="#services" className="hover:text-teal-400 transition-colors line-clamp-1">
-                    {s.title}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-
           {/* Location & Contact */}
-          <div className="lg:col-span-3 space-y-3">
+          <div className="space-y-3 md:justify-self-end">
             <h4 className="text-sm font-bold text-white uppercase tracking-wider">{t.footer.contactTitle}</h4>
-            <div className="space-y-2 text-stone-300 text-xs">
+            <div className="space-y-2 text-stone-300 text-xs sm:text-sm">
               <p className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-teal-400 shrink-0 mt-0.5" />
                 <span>{t.contact.addressVal}</span>
